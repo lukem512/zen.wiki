@@ -2,7 +2,7 @@ If you wish log an [action](Action) as you perform it you can use the 'real time
 
 The real time feature allows you to log as action as you perform it; a timer will be shown to help you keep track of how long you have spent on your task. To begin, click the 'Start' button.
 
-![The 'real-time' page](http://i.imgur.com/dNWTwtT.png)
+![The 'real-time' page](http://i.imgur.com/D9M5QG1.png)
 
 If you are [pledged](Pledge) to a [schedule](Schedule) that begins soon, or is currently ongoing, this will be shown to you. Any other participants pledged to the same schedule will be visible when they begin logging their own action. When a schedule begins, and once it has finished, a notification sound will play.
 
