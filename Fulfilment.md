@@ -1,1 +1,1 @@
-The concept of an fulfilment within Zen is a log of an [action](Action) that has been performed by a user. A fulfilment is made by logging it [live](Logging an action in real time,) using the timer built into Zen, or by logging it in [retrospect](Logging an action in retrospect).
+The concept of an fulfilment within Zen is a log of an [action](Action) that has been performed by a user. A fulfilment is made by logging it [live](Logging an action in real time), using the timer built into Zen, or by logging it in [retrospect](Logging an action in retrospect).
