@@ -1,5 +1,3 @@
-# Signing in
-
 To sign into Zen you must click the 'Sign in' link at the top-right of the page.
 
 A form will then be shown to you. Enter your username and password and press the 'Sign in' button. You will be taken to your home page if the details you entered were correct.
