@@ -1,0 +1,1 @@
+The concept of a schedule within Zen is a time organised by a user to perform an [activity](Activity). Schedules can be joined by other users who are [pledging](Pledge) to attend.
