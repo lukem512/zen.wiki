@@ -1,1 +1,1 @@
-The concept of an Activity within Zen is a task that the user wishes to fulfil. The framework is set up to perform a study into _meditation_, which is the default Activity.
+The concept of an activity within Zen is a task that the user wishes to fulfil. The framework is set up to perform a study into _meditation_, which is the default activity.
