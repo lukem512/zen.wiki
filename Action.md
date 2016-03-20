@@ -1,0 +1,1 @@
+The concept of an action within Zen is a task that the user wishes to fulfil. The framework is set up to perform a study into _meditation_, which is the default action.
