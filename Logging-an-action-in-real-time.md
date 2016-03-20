@@ -1,6 +1,6 @@
 If you wish log an [action](Action) as you perform it you can use the 'real time' feature. To do this, click on the 'Log meditation' button at the top of the screen. This page will show you some statistics about your previously completed actions. Click on the 'Meditate now' button.
 
-The real time feature allows you to log as action as you perform it; a timer will be shown to help you keep track of how long you have spent on your task. To begin, click the 'Start' button. If, at any time, you need to pause your session, clicking the 'Pause' button will stop the timer.
+The real time feature allows you to log as action as you perform it; a timer will be shown to help you keep track of how long you have spent on your task. To begin, click the 'Start' button.
 
 ![The 'real-time' page](http://i.imgur.com/dNWTwtT.png)
 
