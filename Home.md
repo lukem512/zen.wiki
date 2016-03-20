@@ -1,1 +1,1 @@
-Welcome to the Zen wiki!
+Zen is a framework for conducting user studies into gamification and social norms. This wiki contains information on the use and management of the framework.
