@@ -4,4 +4,4 @@ A form will then be shown to you. Enter your username and password and press the
 
 ## Troubleshooting
 
-If you entered an incorrect username or password you will be shown a message saying "We couldn't find an account with that username" or "The password you entered is incorrect". Check your details and try again. If you have forgotten your credentials, or believe that you can't sign in due to an error, visit the 'Contact us' page and contact the website administrators.
+If you entered an incorrect username or password you will be shown a message saying "_We couldn't find an account with that username_" or "_The password you entered is incorrect_". Check your details and try again. If you have forgotten your credentials, or believe that you can't sign in due to an error, visit the 'Contact us' page and contact the website administrators.
