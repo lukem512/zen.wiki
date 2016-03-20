@@ -1,3 +1,1 @@
-The concept of a pledge within Zen is a commitment made by a user to [fulfil](Fulfilment) a [schedule](Schedule). A user can create schedules, or join those created by other users, and are pledging to attend those by doing so.
-
-A pledge is fulfilled by logging an [action](Action). This can be doing [live](Logging an action in real time,) using the timer built into Zen, or by logging it in [retrospect](Logging an action in retrospect).
+The concept of a pledge within Zen is a commitment made by a user to [fulfil](Fulfilment) a [schedule](Schedule). A user can create schedules, or join those created by other users, and are pledging to attend those by doing so. A pledge is fulfilled by logging an [action](Action).
