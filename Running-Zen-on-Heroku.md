@@ -1,4 +1,4 @@
-``It is possible to run Zen from [Heroku](https://heroku.com/), quickly allowing a free and simple deployment of your application. To do this, sign up for an account with Heroku and download the [toolbelt](https://toolbelt.heroku.com/).
+It is possible to run Zen from [Heroku](https://heroku.com/), quickly allowing a free and simple deployment of your application. To do this, sign up for an account with Heroku and download the [toolbelt](https://toolbelt.heroku.com/).
 
 To begin, you must sign into your Heroku account.
 
