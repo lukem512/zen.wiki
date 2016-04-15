@@ -21,7 +21,7 @@ http://stark-fog-398.herokuapp.com/ | https://git.heroku.com/stark-fog-398.git
 Git remote heroku added
 ```
 
-You can now make any changes or customisations to Zen. Make sure you edit `config.js` to include your database and admin credentials.
+You can now make any changes or customisations to Zen. Make sure you edit the [configuration file](Configuration file) to include your database and admin credentials.
 
 To publish your application you must commit the changes to the Heroku git branch.
 
