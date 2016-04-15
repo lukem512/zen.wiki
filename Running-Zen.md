@@ -34,7 +34,7 @@ Before you can run your application you must first run the install command. This
 
 ```
 $zen> npm install
-``
+```
 
 The platform can now be run using:
 
