@@ -31,3 +31,6 @@ dictionary: {
 }
 ```
 
+A minimum configuration for a production-ready study *must* include an admin username and password and a `tokenSecret`.
+
+The configuration must also include a valid MongoDB database URI. This can be installed locally or on another machine.
